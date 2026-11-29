@@ -104,6 +104,3 @@ Planned, after iOS is stable and in production. but rest assured, there definite
 
 > [!NOTE]
 > ritsu! is an independent, free fan project. It is not affiliated with, endorsed by, or sponsored by ppy Pty Ltd. "osu!" is a trademark of ppy Pty Ltd.
-
-
-[^1]: Version 3.1.0-3 is basically what was distributed in the public beta test as 3.0.0-5, I wanted to clean up my version tags so it was made into 3.1.0-3. 3.0.0-5 will be expired from testing soon, build 4 of v3 should have already been expired at the time of this edit.

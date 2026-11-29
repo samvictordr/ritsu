@@ -59,13 +59,15 @@ what's new with 3.1.0-5:
 
 ## features in pipeline
 - [ ] Widget Support (choices bw pp, Global Rank, ii, or country rank) - Home screen (+ lock screen for iOS)
-- [ ] Compatibility for iPad & iPhone Duo
+- [ ] Compatibility for iPad & iPhone Duo (lacking dedicated testers. if you are interested, dm the official ritsu! bluesky: @ritsuapp.bsky.social)
 - [x] Customizable accents for app theming
 - [ ] Android release (public beta)
 - [ ] play-style and improvement analysis (ferry ii)
 - [ ] enhanced visuals for past play analysis
 - [ ] Mutualify feature parity
 - [ ] Light and dark mode toggles
+- [ ] Beatmap look up
+- [ ] User look up
 
 
 ## Privacy
@@ -99,6 +101,11 @@ Not for now no. It's planned, soon.
 Planned, after iOS is stable and in production. but rest assured, there definitely will be a Android build. When it does drop, it will show only in the readme here as a beta link and is likely not be announced anywhere. 
 </details>
 
+<details>
+<summary>will ritsu! ever become paid/have in app subscriptions? </summary>
+<br>
+Nope & nope. That is not planned, and will not ever be done to ritsu! ever. 
+</details>
 
 <br/>
 

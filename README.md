@@ -49,24 +49,21 @@ also, make sure if you're opening an issue, that issue hasn't been opened before
 https://github.com/user-attachments/assets/21efa22c-9e68-4839-8c39-7a5800bb601c
 
 
-what's new with 3.1.0-3[^1]:
- - UI updates. took feedback to heart.
- - Hit distribution percentage bug fixed in the stats history page
- - redesigned profile page (Me)
- - brought home cards to consistent sizes
- - Detailed map display now collapses to header on scroll, previously did not in 3.0.0-4
- - Personal bests cards removed, set up redesigned
- - Added Sentry user feedback, prepping for Android release
- - Laid foundation for Widgets and customizable accents for the app theme, will ship in next minor version
- - Play time showing 0h on the Me tab is fixed
- - The stats history graph transitions are fixed
+what's new with 3.1.0-5:
+- Settings is now it's own page, access it using the gear icon in the Me page, 
+- A new "about ritsu!" page, where you can check what version you're on and also check the offical ritsu! X account (probably will use this for announcements of major features. I might pivot to using Bluesky instead, but X for now)
+- ritsu! now supports themes and customizations! A few color combos have been added for now :)
+- Star rating pills now use osu!'s own offcial difficulty colours (thank you for the feedback!)
+- Peak ranking bug fixed (thanks XAER!!)
+- Recent plays now show how long ago each was play was played.
 
 ## features in pipeline
 - [ ] Widget Support (choices bw pp, Global Rank, ii, or country rank) - Home screen (+ lock screen for iOS)
 - [ ] Compatibility for iPad & iPhone Duo
-- [ ] Customizable two tone accents for app theming
+- [x] Customizable accents for app theming
 - [ ] Android release (public beta)
-- [ ] Play-style and improvement analysis (ferry ii)
+- [ ] play-style and improvement analysis (ferry ii)
+- [ ] enhanced visuals for past play analysis
 - [ ] Mutualify feature parity
 - [ ] Light and dark mode toggles
 

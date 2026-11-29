@@ -104,7 +104,7 @@ Planned, after iOS is stable and in production. but rest assured, there definite
 <details>
 <summary>will ritsu! ever become paid/have in app subscriptions? </summary>
 <br>
-Nope & nope. That is not planned, and will not ever be done to ritsu! ever. 
+Nope & nope.
 </details>
 
 <br/>

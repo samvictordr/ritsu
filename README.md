@@ -2,10 +2,16 @@
   <img src="media/icon.png" width="128" alt="ritsu! app icon">
 </p>
 
+<p align="center">
+  <a href="https://bsky.app/profile/ritsuapp.bsky.social">
+    <img src="https://img.shields.io/badge/Bluesky-@ritsuapp.bsky.social-0285FF?style=flat&logo=bluesky&logoColor=white" alt="Bluesky" />
+  </a>
+</p>
+
 # ritsu!
 
 A companion app for osu! players. ritsu! shows your stats, top plays, rank
-history and friends in one place on your phone.
+history and friends in one place on your phone. Official updates on [BlueSky](https://bsky.app/profile/ritsuapp.bsky.social).
 
 ## join the iOS beta
 
@@ -24,8 +30,8 @@ or watch this repository for updates.
 - **Home:** pp, global and country rank, accuracy, play count, at a glance.
 - **Stats:** rank and pp history (via [osu!track](https://ameobea.me/osutrack/)), grade counts, mods in your top plays.
 - **Plays:** your top and recent plays.
-- **Maps:** search beatmaps; open a map for its difficulty stats and the song on Spotify (best effort matching. it does it's best)
-- **Social:** add friends with a private friend code and compare progress (kinda borked for now, under dev)
+- **Maps:** open a map you've played before for its difficulty stats and the song on Spotify (Check TestFlight Feedback resolution status for the multi-platform search [here.](https://github.com/samvictordr/ritsu/issues/1))
+- **Customizable themes:** customization three tone themes
 - All four modes: osu!, taiko, catch and mania.
 
 You sign in with your osu! account on osu! web. ritsu! never really sees
@@ -42,7 +48,7 @@ using ritsu! and tap **Share Beta Feedback**.
 
 also, make sure if you're opening an issue, that issue hasn't been opened before (or similar ones)
 
-## here's a quick demo if you wanna see (this is build 3.1.0-1 public beta)
+## here's a quick demo if you wanna see (this is build 3.1.0-1 public beta, outdated demo, will replace)
 
 
 
@@ -58,6 +64,8 @@ what's new with 3.1.0-5:
 - Recent plays now show how long ago each was play was played.
 
 ## features in pipeline
+> [!NOTE]
+> check the issues for status of TestFlight Feedbacks, I keep updating them as I get feedback from the public beta testers.
 - [ ] Widget Support (choices bw pp, Global Rank, ii, or country rank) - Home screen (+ lock screen for iOS)
 - [ ] Compatibility for iPad & iPhone Duo (lacking dedicated testers. if you are interested, dm the official ritsu! bluesky: @ritsuapp.bsky.social)
 - [x] Customizable accents for app theming

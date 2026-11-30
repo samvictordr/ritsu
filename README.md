@@ -31,7 +31,7 @@ or watch this repository for updates.
 - **Stats:** rank and pp history (via [osu!track](https://ameobea.me/osutrack/)), grade counts, mods in your top plays.
 - **Plays:** your top and recent plays.
 - **Maps:** open a map you've played before for its difficulty stats and the song on Spotify (Check TestFlight Feedback resolution status for the multi-platform search [here.](https://github.com/samvictordr/ritsu/issues/1))
-- **Customizable themes:** customization three tone themes
+- **Customizable themes:** customizable three tone themes
 - All four modes: osu!, taiko, catch and mania.
 
 You sign in with your osu! account on osu! web. ritsu! never really sees
@@ -106,7 +106,7 @@ Not for now no. It's planned, soon.
 <details>
 <summary>is there an Android build?</summary>
 <br>
-Planned, after iOS is stable and in production. but rest assured, there definitely will be a Android build. When it does drop, it will show only in the readme here as a beta link and is likely not be announced anywhere. 
+Planned, after iOS is stable and in production. but rest assured, there definitely will be a Android build. When it does drop, it will show only in the readme here as a beta link and is likely to be announced only on the official ritsu! bluesky. 
 </details>
 
 <details>

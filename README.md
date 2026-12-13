@@ -48,13 +48,6 @@ using ritsu! and tap **Share Beta Feedback**.
 
 also, make sure if you're opening an issue, that issue hasn't been opened before (or similar ones)
 
-## here's a quick demo if you wanna see (this is build 3.1.0-1 public beta, outdated demo, will replace)
-
-
-
-https://github.com/user-attachments/assets/21efa22c-9e68-4839-8c39-7a5800bb601c
-
-
 what's new with 3.1.0-5:
 - Settings is now it's own page, access it using the gear icon in the Me page, 
 - A new "about ritsu!" page, where you can check what version you're on and also check the offical ritsu! X account (probably will use this for announcements of major features. I might pivot to using Bluesky instead, but X for now)

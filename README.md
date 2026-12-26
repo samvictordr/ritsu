@@ -59,7 +59,7 @@ what's new with 3.1.0-5:
 ## features in pipeline
 > [!NOTE]
 > check the issues for status of TestFlight Feedbacks, I keep updating them as I get feedback from the public beta testers.
-- [ ] Widget Support (choices bw pp, Global Rank, ii, or country rank) - Home screen (+ lock screen for iOS)
+- [x] Widget Support (choices bw pp, Global Rank, ii, or country rank) - Home screen (+ lock screen for iOS)
 - [ ] Compatibility for iPad & iPhone Duo (lacking dedicated testers. if you are interested, dm the official ritsu! bluesky: @ritsuapp.bsky.social)
 - [x] Customizable accents for app theming
 - [ ] Android release (public beta)
